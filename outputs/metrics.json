@@ -1,0 +1,59 @@
+{
+  "dataset": "scikit-learn load_wine",
+  "split": "stratified 60/20/20, random_state=42",
+  "depth_cv_means": {
+    "1": 0.43150253932862626,
+    "3": 0.852459361530569,
+    "5": 0.8609623291511838
+  },
+  "selected_configuration": {
+    "max_depth": 4,
+    "min_samples_leaf": 1,
+    "mean_cv_macro_f1": 0.9057585898643914
+  },
+  "test_confusion_matrix": [
+    [
+      11,
+      1,
+      0
+    ],
+    [
+      0,
+      14,
+      0
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "test_macro_f1": 0.9457411645054665,
+  "test_accuracy": 0.9444444444444444,
+  "per_class": {
+    "class_0": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 12.0
+    },
+    "class_1": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1-score": 0.9333333333333333,
+      "support": 14.0
+    },
+    "class_2": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 10.0
+    }
+  },
+  "regression": {
+    "mae": 0.5,
+    "mse": 0.375,
+    "rmse": 0.6123724356957945,
+    "r2": 0.9486081370449679
+  }
+}
